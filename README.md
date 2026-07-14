@@ -1,1 +1,1 @@
-# Cousera_12
+# week2-rd-responsive-hw-starter
